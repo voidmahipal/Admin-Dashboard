@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    border: 2px solid black;
+    grid-column: 2/3;
+}
+aside{
+    border: 2px solid black;
+    grid-column: 1/2;
+    grid-row: 1/span 2;
+    padding: 12px;
+    background-color: blue;
+}
+aside button{
+    background-color: inherit;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    border: 0px;
+}
+main{
+    border: 2px solid black;
+    grid-column: 2/3;
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+}
+aside{
+    display: grid;
+    grid-template-rows: 1fr 10fr;
+}
+.banner{
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    gap:12px
+}
+.banner svg{
+    height: 35px;
+    width: 35px;
+    justify-self: center;
+}
+.banner h1{
+    display: inline;
+    font-size: 25px;
+}
+nav{
+    display: grid;
+    grid-template-rows: 2fr 1fr 4fr;
+    gap: 50px;
+}
+nav .personal{
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    gap: 12px;
+}
+nav .personal svg{
+    height: 20px;
+    width: 20px;
+    justify-self: center;
+    align-self: center;
+}
+nav .personal button{
+    justify-self: start;
+    align-self: center;
+}
+nav .settings{
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    gap: 6px;
+}
+nav .settings svg{
+    height: 20px;
+    width: 20px;
+    justify-self: center;
+    align-self: center;
+}
+nav .settings button{
+    justify-self: start;
+    align-self: center;
+}
