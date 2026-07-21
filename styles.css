@@ -3,11 +3,9 @@
     padding: 0;
 }
 header{
-    border: 2px solid black;
     grid-column: 2/3;
 }
 aside{
-    border: 2px solid black;
     grid-column: 1/2;
     grid-row: 1/span 2;
     padding: 12px;
@@ -21,12 +19,12 @@ aside button{
     border: 0px;
 }
 main{
-    border: 2px solid black;
     grid-column: 2/3;
 }
 .container{
     display: grid;
     grid-template-columns: 1fr 4fr;
+    grid-template-rows: 1fr 4fr;
 }
 aside{
     display: grid;
@@ -84,4 +82,95 @@ nav .settings svg{
 nav .settings button{
     justify-self: start;
     align-self: center;
+}
+header{
+    display: grid;
+    padding: 15px 25px 15px 25px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+.about{
+   display: grid;
+   grid-template-columns: 2fr 1fr;
+}
+.about p{
+    display: inline;
+}
+.search{
+    display: grid;
+    grid-template-columns: 1fr 10fr;
+    align-items: center;
+}
+.search button{
+    background-color: white;
+    border: 0px;
+}
+.search svg{
+    height: 30px;
+    width: 30px;
+}
+.search input{
+    width: 580px;
+    height: 30px;
+    border-radius: 12px;
+    background-color: rgb(224, 221, 221);
+    border: 0px;
+}
+.profile{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    align-items: center;
+}
+.notification{
+    width: 30px;
+    height: 30px;
+    justify-self: end;
+}
+.profile h2{
+    font-size: 15px;
+}
+.pfp img{
+    border-radius: 50%;
+}
+.profile button{
+    background-color: white;
+    border: 0px;
+}
+.intro{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+.intro p{
+    display: inline;
+}
+.greet{
+    display: grid;
+    grid-template-columns: 1fr 10fr;
+    gap: 15px;
+}
+.pfp1{
+    background-color: white;
+    border: 0px;
+}
+.pfp1 img{
+    border-radius: 50%;
+}
+.greet p{
+    font-size: 20px;
+}
+button+div{
+    align-self: center;
+}
+.option{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    align-items: center;
+    gap: 40px;
+}
+.option button{
+    border: 0px;
+    border-radius: 15px;
+    height: 35px;
+    background-color: #1892D3;
+    color: white;
+    font-weight: 600;
 }
