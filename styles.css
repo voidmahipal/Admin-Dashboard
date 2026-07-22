@@ -2,6 +2,16 @@
     margin: 0;
     padding: 0;
 }
+body{
+    font-family: "Roboto",sans-serif;
+}
+button:hover{
+    cursor: pointer;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
 header{
     grid-column: 2/3;
 }
@@ -173,4 +183,67 @@ button+div{
     background-color: #1892D3;
     color: white;
     font-weight: 600;
+}
+main{
+    background-color: #E2E8F0;
+    padding: 30px 30px 40px 15px;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;
+}
+.projects{
+    grid-row: 1/span 2;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 10px;
+}
+.projects article{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    grid-auto-rows: 1fr;
+    gap: 20px;
+}
+.card{
+    background-color: white;
+    border-left: 8px solid #f0b429;
+    border-radius: 10px;
+    padding-top: 20px;
+    padding-left: 20px;
+}
+.card p{
+    padding-right: 60px;
+}
+.announcements{
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 10px;
+}
+.announcements div{
+    background-color: white;
+    border-radius: 12px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.news{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.trending button{
+    border: 0px;
+    background-color: white;
+    border-radius: 50%;
+}
+.trending>div{
+    background-color: white;
+    border-radius: 12px;
+    padding: 15px;
+    display: grid;
+    gap: 10px;
+}
+.trending div div{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
+.trending div div button{
+    grid-row: 1/span 2;
 }
